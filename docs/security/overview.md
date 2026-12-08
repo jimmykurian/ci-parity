@@ -50,10 +50,8 @@ workflows, composite actions, runner files, `.ci-parity.yml` and the baseline.
   carries a secret.
 - CodeQL's default setup scans the Go, the workflows and the docs site's scripts on every
   pull request and weekly.
-- Dependabot raises alerts and opens security updates only; `.github/dependabot.yml` turns
-  version updates off. Its pull requests have Conventional Commit titles: `fix(deps):` for
-  Go modules, so a fix to one in the binary releases a patch, `build(deps):` for the docs
-  site's packages and `ci(deps):` for the actions.
+- Dependabot raises alerts for vulnerable dependencies and opens no pull requests: its
+  security and version updates are off. An alert is fixed in a pull request of our own.
 - Private vulnerability reporting takes reports as [SECURITY.md](../../SECURITY.md)
   describes.
 
@@ -63,4 +61,4 @@ workflows, composite actions, runner files, `.ci-parity.yml` and the baseline.
 - [SECURITY.md](../../SECURITY.md)
 - [Design decisions](../architecture/decisions.md)
 
-Last reviewed: 2026-10-28
+Last reviewed: 2026-12-07
