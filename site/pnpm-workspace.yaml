@@ -13,3 +13,12 @@ overrides:
   # GHSA-238p-pmpm-9mq7 (Dependabot alert 1), via astro-mermaid > mermaid, whose 11.x
   # line pins katex ^0.16. The docs' diagrams use no math, so katex isn't exercised.
   'katex@<0.18.2': '^0.18.2'
+  # GHSA-p4f5-76q4-ffq7 (Dependabot alert 10), via astro. Fixed inside astro's ^8.3.5.
+  'vite@<8.3.7': '^8.3.7'
+  # GHSA-qm7q-q8h9-jg8q and GHSA-hrxw-jjj6-2g2j (alerts 6 and 7), via mermaid. Fixed
+  # inside mermaid's ^3.3.3.
+  'dompurify@<3.5.0': '^3.5.0'
+  # GHSA-2xp8-p559-r942, GHSA-4x64-245j-54h4 and GHSA-9j36-46c5-8qff (alerts 8, 9 and 11),
+  # via astro > svgo and svgo > css-select, which ask for ^7. 8.x's only breaking change
+  # is ESM-only, which Node 24 loads through require().
+  'css-what@<8.1.0': '^8.1.0'
