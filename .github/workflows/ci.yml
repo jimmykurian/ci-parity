@@ -248,7 +248,7 @@ jobs:
           version: 2026.10.21
           install_args: task
       - id: findings
-        uses: jimmykurian/ci-parity@6f3456a45147b8650f3473bc3d72c6290bb90648 # v1.0.0 with the Windows unzip fix; repin to v1.0.1
+        uses: jimmykurian/ci-parity@c146acd34c1ac0c4f5bf2d37ccc5d3f99c3d3896 # v1.0.1
         with:
           working-directory: testdata/fixtures/inline-tools
           format: text
@@ -259,7 +259,7 @@ jobs:
           TOLERATED: ${{ steps.findings.outputs.tolerated }}
         run: task action:expect -- 8 0 0
       # This repository has no findings, so the downloaded release must pass it.
-      - uses: jimmykurian/ci-parity@6f3456a45147b8650f3473bc3d72c6290bb90648 # v1.0.0 with the Windows unzip fix; repin to v1.0.1
+      - uses: jimmykurian/ci-parity@c146acd34c1ac0c4f5bf2d37ccc5d3f99c3d3896 # v1.0.1
 
   report:
     name: Check table
