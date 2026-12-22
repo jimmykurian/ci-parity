@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.1](https://github.com/jimmykurian/ci-parity/compare/v1.0.0...v1.0.1) (2026-12-22)
+
+
+### Bug Fixes
+
+* **action:** extract the Windows archive with PowerShell when unzip is missing ([629b81c](https://github.com/jimmykurian/ci-parity/commit/629b81ca350ad433c1dd139f895ce523b8a3fd79))
+* build with Go 1.27.5 for the encoding/json fix (GO-2026-7038) ([629b81c](https://github.com/jimmykurian/ci-parity/commit/629b81ca350ad433c1dd139f895ce523b8a3fd79))
+
 ## [1.0.0](https://github.com/jimmykurian/ci-parity/compare/v0.10.0...v1.0.0) (2026-10-29)
 
 
