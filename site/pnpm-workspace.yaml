@@ -28,3 +28,14 @@ overrides:
   'parse5@<8.1.1': '^8.1.1'
   # GHSA-rfgr-cjwv-66j6 (alert 12), via sharp. Fixed inside sharp's ^7.8.5.
   'semver@<7.8.6': '^7.8.6'
+  # GHSA-mc5p-3gj7-h877 (alert 14), via mermaid. Fixed inside mermaid's ^1.45.1.
+  'es-toolkit@<1.53.1': '^1.53.1'
+  # GHSA-67xj-gfww-g738 (alert 15), via expressive-code > postcss-nested. Fixed inside
+  # postcss-nested's ^7.0.0.
+  'postcss-selector-parser@<7.1.8': '^7.1.8'
+  # GHSA-67qx-9g9r-35qr and GHSA-qx47-vpjg-465w (alerts 16 and 17), via astro > svgo >
+  # css-select. No 3.x domutils is fixed, and 4.x needs domhandler 6, so css-select moves
+  # to 7, which uses both. svgo calls only is, selectAll and selectOne, with its own
+  # adapter; 7.x removed none of them.
+  'css-select@<7.0.0': '^7.0.0'
+  'domutils@<4.1.0': '^4.1.0'
